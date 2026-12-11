@@ -1,0 +1,20 @@
+{
+  "categories": {
+    "Images": [".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg", ".bmp", ".ico", ".heic"],
+    "Documents": [".pdf", ".doc", ".docx", ".txt", ".md", ".rtf", ".odt", ".epub"],
+    "Spreadsheets": [".csv", ".xlsx", ".xls", ".ods", ".tsv"],
+    "Presentations": [".ppt", ".pptx", ".odp", ".key"],
+    "Audio": [".mp3", ".wav", ".flac", ".aac", ".ogg", ".m4a"],
+    "Video": [".mp4", ".mkv", ".mov", ".avi", ".webm", ".wmv"],
+    "Archives": [".zip", ".rar", ".7z", ".tar", ".gz", ".bz2"],
+    "Code": [".py", ".js", ".ts", ".jsx", ".tsx", ".html", ".css", ".json", ".yaml", ".yml", ".xml", ".sql", ".sh", ".ps1"],
+    "Installers": [".exe", ".msi", ".msix", ".dmg", ".pkg", ".deb", ".appimage"]
+  },
+  "default_category": "Other",
+  "ignore_extensions": [".tmp", ".part", ".crdownload", ".download", ".partial"],
+  "ignore_names": ["desktop.ini", "thumbs.db", ".ds_store", ".organizer_history.json", "organizer.log"],
+  "organize_by_date": false,
+  "date_format": "%Y-%m",
+  "skip_exact_duplicates": false,
+  "archive_folder": "Archive"
+}
